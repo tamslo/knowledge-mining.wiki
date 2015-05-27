@@ -1,7 +1,5 @@
 ## Welcome to the KnowMin-MIK wiki!
 
-
-
 ### Meeting Notes:
 * [29. April 2015](Meeting 29.4.2015)
 * [6. April 2015](Meeting 6.4.2015)  
