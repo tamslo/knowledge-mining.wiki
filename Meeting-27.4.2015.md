@@ -16,5 +16,5 @@
 * in zwei Wochen ERGEBNISSE
 
 ### Organizational
-nächste Woche kein Treffen
-Präsentation per Mail
+* nächste Woche kein Treffen
+* Präsentation per Mail
