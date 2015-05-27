@@ -22,3 +22,12 @@
  
 ###Termin für unser nächstes internes Treffen
 * Montag 14:15 Uhr in der D-School
+
+### Todo
+* Slack einrichten
+* Github Repo einrichten
+* mit neuer Umgebung vertraut machen
+  * Kategorien rauspicken & Eigenschaften zuordnen
+  * Welche Kategorien sind aussagekräftig, welche weniger? 
+  * Strukturen (Hierarchien?) verwenden
+  * Dump-Format anschauen
