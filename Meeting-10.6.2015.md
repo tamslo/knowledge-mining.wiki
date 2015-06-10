@@ -15,6 +15,7 @@
 - Zahlen
   - avg. Kategorien pro Subjekt
   - Mindestanzahl Subjects per Category
+  - alles, was noch Sinn macht
 - Andere Mögichkeiten um vernünftige Vorschläge rauszubekommen
 - Categories als Subject rausfiltern
 - Andere Indices auf cs_join
