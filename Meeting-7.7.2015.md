@@ -13,6 +13,7 @@
   * mehrere Taxonomien ... (also kein Baum)
   * Verbindungen mit sko:broader Predicate
 * UTC Offset verschiedene Formate
+* Tradeoff: viele richtige neue Werte vs. ein paar falsche
 
 # Fehler finden
 * Lists und Lists of Lists rausfiltern
