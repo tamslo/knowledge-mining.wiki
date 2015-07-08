@@ -3,6 +3,7 @@
 **[Slack page](https://knowmin-mik.slack.com/)**
 
 ### Meeting Notes:
+* [8. Juli 2015](Meeting 8.7.2015)
 * [7. Juli 2015](Meeting 7.7.2015)
 * [1. Juli 2015](Meeting 1.7.2015)
 * [10. Juni 2015](Meeting 10.6.2015)
