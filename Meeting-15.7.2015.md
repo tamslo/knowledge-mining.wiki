@@ -9,9 +9,11 @@
 ## Poster
 
 - PowerPoint ok, nähere Informationen im Zweifel nachher
+- Bis Montag Mittag
+- Kommentare bis Freitag
 
 ## Latex Editor
 
 - ShareLatex oder Overleaf
 
-## Ausarbeitung und Abgabe der Implementierung bis Ende August
+### Ausarbeitung und Abgabe der Implementierung bis Ende August
