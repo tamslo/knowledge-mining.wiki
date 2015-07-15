@@ -13,3 +13,5 @@
 ## Latex Editor
 
 - ShareLatex oder Overleaf
+
+## Ausarbeitung und Abgabe der Implementierung bis Ende August
